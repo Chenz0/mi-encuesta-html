@@ -1,0 +1,78 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+</head>
+<body>
+
+  <h1 id="title">Formulario de Encuesta</h1>
+  <p id="description">Gracias por participar en nuestra encuesta. Por favor completa la información solicitada.</p>
+
+  <form id="survey-form">
+
+    <label id="name-label" for="name">Nombre:</label>
+    <input id="name" type="text" placeholder="Introduce tu nombre" required>
+
+    <br><br>
+
+    <label id="email-label" for="email">Correo electrónico:</label>
+    <input id="email" type="email" placeholder="Introduce tu correo" required>
+
+    <br><br>
+
+    <label id="number-label" for="number">Edad:</label>
+    <input id="number" type="number" min="13" max="120" placeholder="Tu edad">
+
+    <br><br>
+
+    <label for="dropdown">¿Cuál es tu situación actual?</label>
+    <select id="dropdown">
+      <option value="estudiante">Estudiante</option>
+      <option value="trabajador">Trabajador</option>
+    </select>
+
+    <br><br>
+
+    <p>¿Qué opción te representa mejor?</p>
+    <label>
+      <input type="radio" name="perfil" value="introvertido"> Introvertido
+    </label>
+    <label>
+      <input type="radio" name="perfil" value="extrovertido"> Extrovertido
+    </label>
+
+    <br><br>
+
+    <p>Selecciona tus intereses:</p>
+    <label>
+      <input type="checkbox" value="tecnologia"> Tecnología
+    </label>
+    <label>
+      <input type="checkbox" value="deporte"> Deporte
+    </label>
+    <label>
+      <input type="checkbox" value="arte"> Arte
+    </label>
+
+    <br><br>
+
+    <label for="comments">Comentarios adicionales:</label>
+    <br>
+    <textarea id="comments" rows="4" cols="30" placeholder="Escribe lo que quieras..."></textarea>
+
+    <br><br>
+
+    <button id="submit" type="submit">Enviar</button>
+
+  </form>
+
+</body>
+</html>
+
+
+** end of index.html **
+
